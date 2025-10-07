@@ -1,0 +1,142 @@
+html {
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-image: url('../yue-ma-XCwh6mdPGB4-unsplash.jpg'); /* Example: ocean background */
+    background-size: cover; /* Makes the image cover the whole screen */
+    background-repeat: no-repeat; /* Prevents tiling */
+    background-attachment: fixed; /* Keeps it static while scrolling */
+    background-position: center; /* Centers the image */-->
+    color: white;
+}
+
+#results {
+    display:none;
+    margin-top: 30px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    color: #202124;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+#searchresults {
+    display: none; /* hide by default */
+}
+#time {
+    display: none
+}
+
+#buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px; /* space between buttons */
+    margin-top: 30px;
+}
+
+#buttons button {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-size: 14px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+#buttons button:hover {
+    border: 1px solid #dadce0;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+#buttons button:active {
+     border: 1px solid #4285F4;
+     color: #4285F4;
+
+}
+
+
+#Title {
+    text-align: center;
+    margin-top: 100px;
+}
+
+#Title h1 {
+    font-family: 'Product Sans', Arial, sans-serif;
+    font-size: 90px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+#Title h1:hover {
+     transform: scale(1.05);
+}
+/* Google-style colors for each letter */
+#Title h1 span:nth-child(1) {
+     color: #4285F4;
+}
+/* Blue */
+#Title h1 span:nth-child(2) {
+     color: #EA4335;
+}
+/* Red */
+#Title h1 span:nth-child(3) {
+     color: #FBBC05;
+}
+/* Yellow */
+#Title h1 span:nth-child(4) {
+      color: #4285F4;
+}
+/* Blue */
+#Title h1 span:nth-child(5) {
+      color: #34A853;
+}
+/* Green */
+#Title h1 span:nth-child(6) {
+       color: #EA4335;
+}
+/* Red */
+
+#query {
+    display: block;
+    margin: 40px auto;
+    width: 50%;
+    max-width: 600px;
+    height: 45px;
+    padding: 0 20px;
+    font-size: 16px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+    outline: none;
+    transition: all 0.2s ease-in-out;
+}
+
+#query:focus {
+    box-shadow: 0 1px 8px rgba(66,133,244,0.4);
+    border-color: #4285F4;
+}
